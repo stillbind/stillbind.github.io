@@ -24,18 +24,22 @@ footer{padding-block:1rem 2rem;border-top:1px solid var(--line)}
 .btn:hover{background:#bef8ed;color:#102628}
 .btn svg{flex:none}
 .hero,.formats,.faq{display:grid;grid-template-columns:2fr 3fr;align-items:center;gap:5%;padding-block:clamp(3rem,6vw,6rem)}
-.hero h1{font-size:clamp(3.5rem,6.2vw,5.35rem);margin:0;line-height:1.03}
+.hero h1{font-size:clamp(2.8rem,4.6vw,3.85rem);margin:0;line-height:1.03}
 em,dt{color:var(--accent)}
 .lede{font-size:1.09em;margin:1.5rem 0 1.9rem;max-width:39ch}
 .hero .small{margin:.65rem 0 0}
 .viewer{display:flex;flex-wrap:wrap;justify-content:center;position:relative;min-width:0}
 .viewer input{position:absolute;width:1px;height:1px;clip-path:inset(50%)}
-.viewer label{padding:.55rem 1.4rem;cursor:pointer;color:var(--muted);border-bottom:2px solid var(--line)}
+.viewer label{padding:.65rem clamp(.55rem,3vw,1.35rem);cursor:pointer;color:var(--muted);border-bottom:2px solid var(--line)}
 .viewer label:hover{color:white}
 .viewer input:checked+label{border-color:var(--accent);color:var(--accent)}
-.screen{order:-1;position:relative;width:100%;aspect-ratio:3/2;margin-bottom:1.2rem;overflow:hidden;border-radius:.55rem;box-shadow:0 16px 36px #0004,0 0 0 1px #ffffff30;background:#101012}
+.screen{order:-1;position:relative;width:100%;aspect-ratio:16/9;margin-bottom:1.2rem;overflow:hidden;border-radius:.55rem;box-shadow:0 16px 36px #0004,0 0 0 1px #ffffff30;background:#101012}
 .screen img{display:block;width:100%;height:100%;object-fit:contain}
-#library:checked~.screen .book,#reader:checked~.screen .shelf{display:none}
+.screen a{display:none;height:100%;cursor:zoom-in}
+.screen a:focus-visible{outline-offset:-4px}
+#library:checked~.screen .shelf,
+#reader:checked~.screen .book,
+#file-types:checked~.screen .extensions{display:block}
 .formats,.faq{align-items:start;border-top:1px solid var(--line);padding-block:3.5rem}
 .home h2,dl,dd{margin:0}
 .home h2{font-size:clamp(2rem,3vw,2.6rem)}
@@ -52,7 +56,7 @@ th,td{padding:.65rem;border:1px solid var(--line);text-align:left;vertical-align
 @media(max-width:54rem){
   .hero,.formats,.faq{grid-template-columns:1fr;gap:2rem;padding-block:2.5rem}
   .hero{text-align:center}
-  .hero h1{font-size:clamp(2.9rem,11vw,4rem)}
+  .hero h1{font-size:clamp(2rem,9vw,3.6rem)}
   .lede{margin:1.15rem auto 1.45rem;font-size:1rem}
   .formats p{max-width:none;margin-bottom:0}
   dl div{grid-template-columns:38% 1fr;gap:.55rem;font-size:.92rem}

@@ -37,7 +37,7 @@
         "priceCurrency": "USD"
       },
       "installUrl": "https://apps.microsoft.com/detail/9P50WSQB2SSH",
-      "screenshot": "https://stillbind.github.io/images/reading.png"
+      "screenshot": ["https://stillbind.github.io/images/library.jpg", "https://stillbind.github.io/images/reader.jpg", "https://stillbind.github.io/images/formats.jpg"]
     }
   ]
 }
@@ -61,8 +61,8 @@
 <main>
   <section class="hero" aria-labelledby="intro">
     <div>
-      <h1 id="intro">Your books.<br>Your files.<br><em>One library.</em></h1>
-      <p class="lede">Stillbind is a free offline PDF, EPUB and comic reader for Windows. It keeps your files, highlights and reading progress on your PC. No account needed.</p>
+      <h1 id="intro">An offline reader<br><em>for Windows.</em></h1>
+      <p class="lede">Read PDFs, EPUBs and comics in Stillbind. Your library, highlights and reading progress stay on your PC. No account needed.</p>
       <a class="btn" href="https://apps.microsoft.com/detail/9P50WSQB2SSH?cid=githubwebsite">
         <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M0 0h9v9H0zm11 0h9v9h-9zM0 11h9v9H0zm11 0h9v9h-9z"/></svg>
         Get it from Microsoft Store
@@ -74,9 +74,18 @@
       <label for="library">Library</label>
       <input id="reader" type="radio" name="view">
       <label for="reader">Reader</label>
+      <input id="file-types" type="radio" name="view">
+      <label for="file-types">Formats</label>
       <div class="screen">
-        <img class="shelf" src="images/01-library.webp" alt="Stillbind library with a grid of sample covers (illustration)" fetchpriority="high">
-        <img class="book" src="images/reading.png" alt="The Island Letter displayed in the EPUB reader with large reflowable text">
+        <a class="shelf" href="images/library.jpg" aria-label="View full library screenshot">
+          <img src="images/library.jpg" width="1600" height="900" alt="Your books. Your files. One library. Stillbind on Windows with illustrated sample covers." fetchpriority="high">
+        </a>
+        <a class="book" href="images/reader.jpg" aria-label="View full reading screenshot">
+          <img src="images/reader.jpg" width="1600" height="900" alt="Read without distractions. The Island Letter open in Stillbind’s EPUB reader.">
+        </a>
+        <a class="extensions" href="images/formats.jpg" aria-label="View full list of supported file extensions">
+          <img src="images/formats.jpg" width="1600" height="900" alt="18 supported file extensions, listed by category below.">
+        </a>
       </div>
     </div>
   </section>
